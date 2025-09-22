@@ -224,4 +224,212 @@ Steps:\n
 3. Strain into serving glass.\n
 Bartender tip: Gives silky texture with airy body — great for citrus or egg-white cocktails.`,
   },
+  {
+    id: 21,
+    name: "Flaming",
+    level: "Advanced",
+    description: `Igniting a drink’s surface for aroma and dramatic effect.\n
+Steps:\n
+1. Pour a small amount of high-proof spirit on top.\n
+2. Light carefully using a long match or lighter.\n
+3. Allow flame to burn briefly, then extinguish safely.\n
+Bartender tip: Always keep a fire extinguisher nearby; stunning for presentation.`,
+  },
+  {
+    id: 22,
+    name: "Infusion with Herbs",
+    level: "Intermediate",
+    description: `Steeping herbs in spirits to impart aroma and flavor.\n
+Steps:\n
+1. Choose fresh or dried herbs and add to spirit.\n
+2. Let sit at room temperature or lightly warm for a few hours.\n
+3. Strain before serving.\n
+Bartender tip: Start with small amounts — herbs can overpower quickly.`,
+  },
+  {
+    id: 23,
+    name: "Bitters Balancing",
+    level: "Intermediate",
+    description: `Using bitters to adjust flavor profile of cocktails.\n
+Steps:\n
+1. Taste cocktail before serving.\n
+2. Add drops of bitters gradually.\n
+3. Stir and taste until desired balance is reached.\n
+Bartender tip: Bitters are concentrated; small adjustments go a long way.`,
+  },
+  {
+    id: 24,
+    name: "Foaming",
+    level: "Advanced",
+    description: `Creating a frothy top layer using egg whites or aquafaba.\n
+Steps:\n
+1. Add egg white or aquafaba to shaker with ingredients.\n
+2. Dry shake (without ice) to emulsify.\n
+3. Shake again with ice to chill and strain.\n
+Bartender tip: Provides smooth, silky texture and visually impressive foam.`,
+  },
+  {
+    id: 25,
+    name: "Layered Garnishing",
+    level: "Beginner",
+    description: `Adding decorative layers like fruit or herbs on top.\n
+Steps:\n
+1. Select garnish appropriate for drink.\n
+2. Place carefully on top without disturbing layers.\n
+Bartender tip: Enhances presentation and aroma for cocktails.`,
+  },
+  {
+    id: 26,
+    name: "Ice Carving",
+    level: "Advanced",
+    description: `Shaping ice for aesthetic or functional purposes.\n
+Steps:\n
+1. Freeze water in molds or carve blocks manually.\n
+2. Use carefully in cocktail to slow dilution.\n
+Bartender tip: Large clear ice is ideal for spirits-forward drinks.`,
+  },
+  {
+    id: 27,
+    name: "Herbal Smoking",
+    level: "Advanced",
+    description: `Adding smoke from herbs like rosemary or thyme.\n
+Steps:\n
+1. Light a small bundle of dried herbs.\n
+2. Trap smoke over the cocktail using a cloche or shaker.\n
+3. Serve immediately.\n
+Bartender tip: Adds subtle aroma — don’t overdo it.`,
+  },
+  {
+    id: 28,
+    name: "Carbonation Adjustment",
+    level: "Intermediate",
+    description: `Tweaking fizz in cocktails.\n
+Steps:\n
+1. Use soda siphon or sparkling water.\n
+2. Adjust CO₂ level according to drink type.\n
+Bartender tip: Lightly carbonated drinks can accentuate flavors without overpowering.`,
+  },
+  {
+    id: 29,
+    name: "Ice Ball Creation",
+    level: "Intermediate",
+    description: `Making spherical ice for cocktails.\n
+Steps:\n
+1. Use a spherical ice mold.\n
+2. Freeze slowly for clarity.\n
+3. Serve to reduce dilution in spirit-forward cocktails.\n
+Bartender tip: Looks fancy and melts slower than cubes.`,
+  },
+  {
+    id: 30,
+    name: "Herbal Infused Syrup",
+    level: "Intermediate",
+    description: `Creating syrups infused with herbs or spices.\n
+Steps:\n
+1. Boil sugar and water to create simple syrup.\n
+2. Add herbs or spices and steep.\n
+3. Strain and store.\n
+Bartender tip: Use in cocktails to complement spirit flavors.`,
+  },
+  {
+    id: 31,
+    name: "Layered Ice",
+    level: "Intermediate",
+    description: `Using ice layers to control dilution and presentation.\n
+Steps:\n
+1. Pour liquid over partially frozen ice.\n
+2. Layer gradually for visual effect.\n
+Bartender tip: Adds flair and control over drink strength.`,
+  },
+  {
+    id: 32,
+    name: "Nitro-Foam Garnish",
+    level: "Advanced",
+    description: `Using whipped cream siphon to create foamy garnishes.\n
+Steps:\n
+1. Mix flavor base with liquid nitrogen or siphon cream.\n
+2. Dispense foam on top of cocktail.\n
+Bartender tip: Dramatic effect; ensures consistency with texture.`,
+  },
+  {
+    id: 33,
+    name: "Swizzle",
+    level: "Beginner",
+    description: `Using a swizzle stick to mix and chill drinks.\n
+Steps:\n
+1. Place stick in glass with ice and ingredients.\n
+2. Spin quickly to combine and chill.\n
+Bartender tip: Classic in tropical tiki drinks — visually fun.`,
+  },
+  {
+    id: 34,
+    name: "Spritzing",
+    level: "Beginner",
+    description: `Adding a light spray of flavor or citrus on top.\n
+Steps:\n
+1. Use atomizer to spritz essential oils or citrus juice.\n
+2. Hold 6–8 inches above drink.\n
+Bartender tip: Adds aroma without altering volume significantly.`,
+  },
+  {
+    id: 35,
+    name: "Cascading Pour",
+    level: "Intermediate",
+    description: `Pouring liquid carefully to maintain layers.\n
+Steps:\n
+1. Use bar spoon or tilted glass.\n
+2. Pour slowly for layered cocktails.\n
+Bartender tip: Requires patience and steady hand.`,
+  },
+  {
+    id: 36,
+    name: "Hot Infusion",
+    level: "Intermediate",
+    description: `Infusing spirits or cocktails with heat.\n
+Steps:\n
+1. Gently heat ingredients in a controlled manner.\n
+2. Add to cocktail for warm, aromatic notes.\n
+Bartender tip: Perfect for winter cocktails like mulled drinks.`,
+  },
+  {
+    id: 37,
+    name: "Quick Chilling",
+    level: "Intermediate",
+    description: `Rapidly chilling cocktails using ice, salt, or frozen tools.\n
+Steps:\n
+1. Add ice and salt to shaker or container.\n
+2. Shake or stir briefly.\n
+Bartender tip: Efficient for high-volume bars.`,
+  },
+  {
+    id: 38,
+    name: "Citrus Peeling",
+    level: "Beginner",
+    description: `Using citrus peel for aroma and flavor.\n
+Steps:\n
+1. Use zester or peeler to create thin strips.\n
+2. Twist over drink to release oils.\n
+Bartender tip: Adds visual flair and aromatic punch.`,
+  },
+  {
+    id: 39,
+    name: "Rim Coating",
+    level: "Beginner",
+    description: `Coating glass rims with sugar, salt, or spices.\n
+Steps:\n
+1. Moisten rim with citrus or syrup.\n
+2. Dip into coating material evenly.\n
+Bartender tip: Enhances flavor and presentation.`,
+  },
+  {
+    id: 40,
+    name: "Infused Ice Cubes",
+    level: "Intermediate",
+    description: `Freezing herbs, fruits, or spices inside ice cubes.\n
+Steps:\n
+1. Place ingredients in ice mold and fill with water.\n
+2. Freeze slowly for clarity.\n
+Bartender tip: Visual effect and subtle flavor enhancement as ice melts.`,
+  },
+
 ];

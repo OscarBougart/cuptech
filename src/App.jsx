@@ -10,8 +10,7 @@ import BrickGrid from './components/BrickGrid';
 const App = () => {
   return (
     <>
-     {/*} <Navbar />*/}
- 
+     <Navbar />      
       <BrickGrid />
     {/*}  <Footer />*/}
     </>
