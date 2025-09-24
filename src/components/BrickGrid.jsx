@@ -3,6 +3,9 @@ import { techniques } from "../data/techniques";
 import { motion, AnimatePresence } from "framer-motion";
 import TechniqueCard from "./TechniqueCard";
 import Footer from "./Footer";
+import Pyramid from "./Pyramid";
+import Title from "./Title";
+
 
 export default function BrickPyramid() {
   const [selected, setSelected] = useState(null);
@@ -27,34 +30,15 @@ export default function BrickPyramid() {
   let techIndex = 0;
 
   return (
+
     <div className="flex flex-col min-h-screen p-5 bg-red-grain fill='%238B1E00'">
+      
+    
       <section className="relative flex-1 flex flex-col justify-center items-end py-10">
-
-        {/* === Animated Cuphead-style Title === */}
-        <div className="flex flex-col mt-10 border-t-8 border-y-8 border-y-yellow-400 uppercase mx-auto my-auto w-fit border-dashed border-spacing-60">
-          <motion.h1
-            className="text-4xl text-3d text-start font-extrabold md:text-8xl leading-snug tracking-wider font-righteous"
-            initial={{ y: -40, rotate: -15, opacity: 0 }}
-            animate={{ y: 0, rotate: 0, opacity: 1 }}
-            transition={{ type: "spring", stiffness: 100, damping: 7, delay: 0.2 }}
-          >
-            The <br />SpiritStack
-          </motion.h1>
-
-          <motion.p
-            className="mt-4 text-lg md:text-2xl font-luckiest text-yellow-300 drop-shadow-md pb-3"
-            initial={{ y: 20, opacity: 0 }}
-            animate={{ y: 0, opacity: 1 }}
-            transition={{ type: "spring", stiffness: 100, damping: 8, delay: 0.5 }}
-          >
-            Learn the High-Flying, Shaker-Swingin’ Tricks of the Trade!
-          </motion.p>
-        </div>
-
         {/* === Brick Pyramid Grid === */}
         <motion.div
           className="flex flex-col items-center mx-auto max-w-5xl  mt-20 sm:px-4"
-          initial={{ translateY: -300, opacity: 0 }}  // entire pyramid from top
+          initial={{ translateY: -300, opacity: 0 }} // entire pyramid from top
           animate={{ translateY: 0, opacity: 1 }}
           transition={{ type: "spring", stiffness: 80, damping: 15 }}
         >
@@ -66,7 +50,7 @@ export default function BrickPyramid() {
               <motion.div
                 key={rowIndex}
                 className="flex flex-wrap sm:flex-nowrap "
-                initial={{ translateY: -150, opacity: 0 }}  // each row from above
+                initial={{ translateY: -150, opacity: 0 }} // each row from above
                 animate={{ translateY: 0, opacity: 1 }}
                 transition={{
                   delay: rowIndex * 0.07,
@@ -80,15 +64,18 @@ export default function BrickPyramid() {
                     key={t.id}
                     onClick={() => setSelected(t)}
                     className="bg-ls-1  px-4 relative sm:px-6 border-2 text-black border-ls-8 py-3 sm:py-4 rounded-3xl cursor-pointer  transition-colors items-center max-w-[180px]  flex justify-center"
-                    initial={{ translateY: -50, opacity: 0 }}  // each brick from above
+                    initial={{ translateY: -50, opacity: 0 }} // each brick from above
                     animate={{ translateY: 0, opacity: 1 }}
                     transition={{
-                      delay: rowIndex * .002,  // stagger effect
+                      delay: rowIndex * 0.002, // stagger effect
                       type: "spring",
                       stiffness: 120,
                       damping: 12,
                     }}
-                    whileHover={{ backgroundColor: "#118ab2", color: "#F8F9FA" }}
+                    whileHover={{
+                      backgroundColor: "#118ab2",
+                      color: "#F8F9FA",
+                    }}
                     whileTap={{ scale: 0.97 }}
                   >
                     <h3 className="font-unbounded font-light tracking-wider px-5 sm:text-lg ">
@@ -106,7 +93,7 @@ export default function BrickPyramid() {
           {selected && (
             <motion.div
               key="modal"
-              className="fixed inset-0 bg-black/70 backdrop-blur-md z-50 flex items-center justify-center"
+              className="z-[9999] fixed inset-0 bg-black/70 backdrop-blur-md z-50 flex items-center justify-center"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
@@ -117,7 +104,7 @@ export default function BrickPyramid() {
                 animate={{ scale: 1, opacity: 1 }}
                 exit={{ scale: 1, opacity: 0 }}
                 transition={{ type: "spring", stiffness: 260, damping: 20 }}
-                className="relative"
+                className="relative z-[10000]"
                 onClick={(e) => e.stopPropagation()}
               >
                 <motion.button
@@ -166,6 +153,7 @@ export default function BrickPyramid() {
       </section>
 
       {/* Footer */}
+      <Title />
       <Footer />
     </div>
   );

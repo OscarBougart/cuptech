@@ -1,18 +1,28 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+import AboutContact from './components/AboutContact';
 import './index.css'
 import Header from "./components/Header";
 import Navbar from "./components/Navbar"
 import Footer from "./components/Footer"
 import BrickGrid from './components/BrickGrid';
+import Title from "./components/Title"
+import Pyramid from "./components/Pyramid"
+import Header2 from './components/Header2';
+import BentoBox from './components/BentoBox';
+import SparkTrail from './components/SparkTrail';
 
 const App = () => {
   return (
     <>
-     <Navbar />      
-      <BrickGrid />
-    {/*}  <Footer />*/}
+    <SparkTrail />
+    <Navbar />      
+    <Header />
+    <Header2 />
+   {/* <BrickGrid/>*/}
+    <BentoBox />
+    <AboutContact />
+    
+    <Footer />
     </>
   );
 }

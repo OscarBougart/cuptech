@@ -34,11 +34,19 @@
 }
 
 
+
 html {
   scroll-behavior: smooth;
 }
 
-.text-3d {
+.text-3d { 
+  text-shadow:
+    
+    ;
+
+}
+
+.text-3d2 {
   color: #fff; 
   text-shadow:
     2px 2px 0 #118ab2,
@@ -85,7 +93,7 @@ html {
 
 @layer base {
   body {
-    @apply font-sans bg-ls-2 text-base;
+    @apply font-sans bg-ls-1 text-base;
   }
 }
 
