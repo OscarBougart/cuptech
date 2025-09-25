@@ -16,8 +16,8 @@ const App = () => {
     <>
     <SparkTrail />
     <Navbar />      
-    <Header />
     <Header2 />
+    <Header />
    {/* <BrickGrid/>*/}
     <BentoBox />
     <AboutContact />

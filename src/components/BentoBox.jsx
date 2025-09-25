@@ -3,23 +3,25 @@ import { motion, AnimatePresence } from "framer-motion";
 import TechniqueCard from "./TechniqueCard";
 import { techniques } from "../data/techniques";
 import Title from "./Title";
+import Title2 from "./Title2";
+
 
 // 🎨 Cuphead-style colors depending on level
 const levelThemes = {
   Beginner: {
-    bg: "bg-yellow-300",
+    bg: "bg-gradient-to-br from-yellow-300 to-yellow-400",
     border: "border-yellow-700",
-    shadow: "shadow-[6px_6px_0_#5A0F00]",
+    shadow: "shadow-[6px_6px_0_#134E4A]",
   },
   Intermediate: {
-    bg: "bg-orange-300",
+    bg: "bg-gradient-to-br from-orange-300 to-orange-400",
     border: "border-orange-700",
-    shadow: "shadow-[6px_6px_0_#5A0F00]",
+    shadow: "shadow-[6px_6px_0_#134E4A]",
   },
   Advanced: {
-    bg: "bg-red-300",
+    bg: "bg-gradient-to-br from-red-300 to-red-400",
     border: "border-red-700",
-    shadow: "shadow-[6px_6px_0_#5A0F00]",
+    shadow: "shadow-[6px_6px_0_#134E4A]",
   },
 };
 
@@ -37,32 +39,64 @@ const sizeClasses = [
 export default function BentoBox() {
   const [selected, setSelected] = useState(null);
 
+  // 🔹 filter state
+  const [filter, setFilter] = useState("All");
+
+  // 🔹 apply filter to techniques
+  const filteredTechniques =
+    filter === "All"
+      ? techniques
+      : techniques.filter((tech) => tech.level === filter);
+
   return (
-    <div id="techniques"
+    <div
+      id="techniques"
       className="
         mx-auto rounded-lg max-w-8xl px-6 py-28
-        bg-[linear-gradient(to_bottom,rgba(139,30,0,0.95),rgba(139,30,0,0.95)),url('src/assets/bgretro3.svg')]
+        bg-[linear-gradient(to_bottom,rgba(13,148,136,0.8),rgba(30,58,138,0.9)),url('src/assets/bgretro3.svg')]
         bg-no-repeat bg-center bg-cover
         "
     >
-      <div className="relative w-full mb-20 flex justify-center">
+      {/* === Title Section === */}
+      <div className="relative w-full mb-12 flex justify-center">
         <div className="relative z-10 md:w-3/4 rounded-full bg-ls-2 border-4 border-yellow-500 py-6 flex justify-center items-center shadow-[6px_6px_0_#8B1E00]">
-          <Title size="text-6xl md:text-8xl" center />
+          <Title2 size="text-6xl md:text-8xl" center />
         </div>
+      </div>
+    
+      {/* === Filter Tabs === */}
+      <div className="flex justify-center gap-4 mb-14">
+        {["All", "Beginner", "Intermediate", "Advanced"].map((lvl) => (
+          <motion.button
+            key={lvl}
+            onClick={() => setFilter(lvl)}
+            whileHover={{ scale: 1.05, rotate: [0, 2, -2, 0] }}
+            whileTap={{ scale: 0.95 }}
+            className={`px-6 py-3 rounded-xl font-luckiest shadow-[4px_4px_0_#5A0F00] transition-all duration-150
+              ${
+                filter === lvl
+                  ? "bg-yellow-400 text-red-900 hover:bg-yellow-300"
+                  : "bg-red-900 text-yellow-300 hover:bg-red-800"
+              }`}
+          >
+            {lvl}
+          </motion.button>
+        ))}
       </div>
 
       {/* === Grid of Techniques === */}
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-6 gap-6">
-        {techniques.map((tech, idx) => {
+        {filteredTechniques.map((tech, idx) => {
           const theme = levelThemes[tech.level] || levelThemes.Beginner;
           const size =
             sizeClasses[Math.floor(Math.random() * sizeClasses.length)];
 
           return (
             <motion.div
+              layout
               key={tech.id || idx}
               onClick={() => setSelected(tech)}
-              className={` ${theme.bg} ${theme.border} ${theme.shadow} ${size} rounded-2xl p-6 cursor-pointer flex flex-col justify-between hover:scale-105 transition-transform`}
+              className={`${theme.bg} ${theme.border} ${theme.shadow} ${size} rounded-2xl p-6 cursor-pointer flex flex-col justify-between hover:scale-105 transition-transform`}
               initial={{ opacity: 0, y: 40 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: idx * 0.1 }}
@@ -71,10 +105,10 @@ export default function BentoBox() {
                 transition: { duration: 0.6 },
               }}
             >
-              <h3 className="text-xl font-luckiest text-red-700 mb-2">
+              <h3 className="text-xl font-luckiest text-red-900 mb-2">
                 {tech.name}
               </h3>
-              <p className="text-sm font-righteous text-yellow-800 italic mb-2">
+              <p className="text-sm font-righteous text-yellow-900 italic mb-2">
                 {tech.level}
               </p>
             </motion.div>
@@ -116,6 +150,7 @@ export default function BentoBox() {
                 description={selected.description}
                 tools={selected.tools}
                 tips={selected.tips}
+                onBack={() => setSelected(null)}
               />
             </motion.div>
           </motion.div>
