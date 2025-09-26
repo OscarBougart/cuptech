@@ -9,7 +9,7 @@ const Header2 = () => {
         id="home"
         className="absolute inset-0 rounded-b-2xl bg-yellow-300 border-b-4 border-black"
       />
-<Stars count={40} maxSize={80} parallaxStrength={8} />
+
       {/* Main Section */}
       <section className="relative flex flex-col md:flex-row justify-between items-center px-8 md:px-20 py-12 gap-12">
         {/* SVG Illustration (Left) */}
